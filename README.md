@@ -1,6 +1,6 @@
 # Sudoku-163B
 
-**简体中文** · [English](Sudoku-163b/README.en.md)
+**简体中文** · [English](./Sudoku-163B/README.en.md)
 
 一个用 C 实现的 9×9 数独求解器。**棋盘本身就是 DFS 栈**。每格用一个 `uint16_t`，低 9 位存当前选择和还没试过的数字，高 7 位指向上一个入栈的格子。整张棋盘之外，只需一个字节记录栈顶。
 
